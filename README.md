@@ -1,3 +1,14 @@
+<div align="center">
+  <p>Visitor count</p>
+  <img src="https://profile-counter.glitch.me/TU_USUARIO/count.svg"/>
+  <br/>
+</div>
+<div>
+  <img src="https://github-readme-stats.vercel.app/api?username=victorsanchez20&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorsanchez20&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=victorsanchez20&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
+</div>
+
 # 💫 About Me:
 Soy Ingeniero de Sistemas, apasionado por el desarrollo de software y la creación de soluciones tecnológicas. Me especializo en el desarrollo Full Stack, trabajando con tecnologías como Java, Spring Boot, Angular y TypeScript, además de bases de datos SQL y herramientas como Docker y Git. Me interesa construir aplicaciones escalables, eficientes y mantenibles, aprender nuevas tecnologías y mejorar continuamente mis habilidades en arquitectura de software, desarrollo backend e integración de servicios.
 
