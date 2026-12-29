@@ -1,4 +1,4 @@
-# ¡Hola! 👋 Soy Víctor Sánchez
+# ¡Hola! Soy Víctor Sánchez
 
 ### Ingeniero de Sistemas | Full Stack Developer
 
